@@ -1190,8 +1190,8 @@ function renderDashboard(root) {
   root.innerHTML = `
     <section class="welcome">
       <div>
-        <h2>${greeting()}, ${escapeHtml(user.name.split(' ')[0])} 👋</h2>
-        <p>Voici la situation financière de ${escapeHtml(cfg.schoolName)} pour l'année ${escapeHtml(cfg.schoolYear)}.</p>
+        <h2>${greeting()} et bienvenue sur ScolFrais 👋</h2>
+          <p>Voici la situation financière de ${escapeHtml(cfg.schoolName)} pour l'année ${escapeHtml(cfg.schoolYear)}.</p>
       </div>
       ${can('paiements') ? `<a class="btn" href="#/paiements">${icon('plus')} Nouveau paiement</a>` : ''}
     </section>
