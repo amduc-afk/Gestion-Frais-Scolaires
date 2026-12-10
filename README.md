@@ -10,6 +10,8 @@ Application web de gestion des frais de scolarité pour un établissement d'ense
 | Comptable | `comptable` | `compta123` |
 | Direction | `direction` | `direction123` |
 
+NB:Ces comptes sont des comptes de démonstration, affichés volontairement pour tester l'application avec des données fictives. Dans une version en production, aucun compte n'est affiché : chaque utilisateur reçoit son propre compte, créé par l'administrateur.
+
 ![Tableau de bord](capture-tableau-de-bord.png)
 
 ## Fonctionnalités
